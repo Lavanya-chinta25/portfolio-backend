@@ -40,7 +40,7 @@ app.post('/api/chat', async (req, res) => {
 
     const data = await response.json();
     res.json(data);
-    
+
   } catch (error) {
     console.error('Server error:', error);
     res.status(500).json({ error: 'Internal server error' });
